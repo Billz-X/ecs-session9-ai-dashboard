@@ -1,0 +1,901 @@
+order_id,days_ago,category,region,quantity,unit_price_cents
+1,90,Electronics,East,1,6278
+2,90,Clothing,West,3,5512
+3,90,Home & Living,North,2,5772
+4,90,Sports,South,1,3848
+5,90,Books,East,4,630
+6,90,Electronics,West,1,15280
+7,90,Clothing,North,2,5311
+8,90,Home & Living,South,1,19590
+9,90,Sports,East,2,14746
+10,90,Books,West,2,2339
+11,89,Books,South,3,3815
+12,89,Electronics,East,1,23926
+13,89,Clothing,West,4,7074
+14,89,Home & Living,North,3,6294
+15,89,Sports,South,2,12029
+16,89,Books,East,1,879
+17,89,Electronics,West,4,15676
+18,89,Clothing,North,3,7135
+19,89,Home & Living,South,3,2623
+20,89,Sports,East,4,5090
+21,88,Sports,North,4,3582
+22,88,Books,South,3,3897
+23,88,Electronics,East,3,78674
+24,88,Clothing,West,2,2639
+25,88,Home & Living,North,1,22868
+26,88,Sports,South,2,10482
+27,88,Books,East,1,4003
+28,88,Electronics,West,2,16238
+29,88,Clothing,North,4,6054
+30,88,Home & Living,South,4,22030
+31,87,Home & Living,West,3,6529
+32,87,Sports,North,3,12641
+33,87,Books,South,2,3245
+34,87,Electronics,East,3,87939
+35,87,Clothing,West,1,11480
+36,87,Home & Living,North,2,18702
+37,87,Sports,South,2,6354
+38,87,Books,East,4,2054
+39,87,Electronics,West,3,86886
+40,87,Clothing,North,2,6813
+41,86,Clothing,East,1,5252
+42,86,Home & Living,West,1,11536
+43,86,Sports,North,4,9773
+44,86,Books,South,1,1364
+45,86,Electronics,East,3,30869
+46,86,Clothing,West,4,7982
+47,86,Home & Living,North,4,5881
+48,86,Sports,South,3,5575
+49,86,Books,East,2,3551
+50,86,Electronics,West,3,79622
+51,85,Electronics,South,4,79484
+52,85,Clothing,East,4,7430
+53,85,Home & Living,West,2,5732
+54,85,Sports,North,4,3978
+55,85,Books,South,1,4027
+56,85,Electronics,East,1,23033
+57,85,Clothing,West,2,8416
+58,85,Home & Living,North,1,13808
+59,85,Sports,South,4,16337
+60,85,Books,East,3,4477
+61,84,Books,North,1,3286
+62,84,Electronics,South,1,73381
+63,84,Clothing,East,3,7073
+64,84,Home & Living,West,1,10817
+65,84,Sports,North,4,6182
+66,84,Books,South,4,513
+67,84,Electronics,East,3,68612
+68,84,Clothing,West,2,9817
+69,84,Home & Living,North,1,21689
+70,84,Sports,South,3,17635
+71,83,Sports,West,2,6008
+72,83,Books,North,3,3623
+73,83,Electronics,South,2,73697
+74,83,Clothing,East,1,11313
+75,83,Home & Living,West,3,17210
+76,83,Sports,North,1,4665
+77,83,Books,South,3,4099
+78,83,Electronics,East,3,34385
+79,83,Clothing,West,1,5446
+80,83,Home & Living,North,1,4006
+81,82,Home & Living,East,4,3467
+82,82,Sports,West,2,5207
+83,82,Books,North,4,4378
+84,82,Electronics,South,2,37741
+85,82,Clothing,East,4,4970
+86,82,Home & Living,West,2,24561
+87,82,Sports,North,3,14074
+88,82,Books,South,3,2294
+89,82,Electronics,East,4,18860
+90,82,Clothing,West,2,5181
+91,81,Clothing,South,1,7039
+92,81,Home & Living,East,1,20477
+93,81,Sports,West,2,8216
+94,81,Books,North,1,790
+95,81,Electronics,South,1,33007
+96,81,Clothing,East,1,2014
+97,81,Home & Living,West,3,3521
+98,81,Sports,North,2,10125
+99,81,Books,South,4,1377
+100,81,Electronics,East,2,77847
+101,80,Electronics,North,4,34850
+102,80,Clothing,South,4,8169
+103,80,Home & Living,East,2,4290
+104,80,Sports,West,1,15124
+105,80,Books,North,3,2234
+106,80,Electronics,South,4,64213
+107,80,Clothing,East,1,3112
+108,80,Home & Living,West,1,14393
+109,80,Sports,North,3,4580
+110,80,Books,South,2,1284
+111,79,Books,West,2,2696
+112,79,Electronics,North,4,21373
+113,79,Clothing,South,4,4506
+114,79,Home & Living,East,3,16359
+115,79,Sports,West,2,3470
+116,79,Books,North,4,3809
+117,79,Electronics,South,1,9630
+118,79,Clothing,East,1,3028
+119,79,Home & Living,West,2,6649
+120,79,Sports,North,4,16913
+121,78,Sports,East,4,8004
+122,78,Books,West,4,4196
+123,78,Electronics,North,1,24579
+124,78,Clothing,South,4,1535
+125,78,Home & Living,East,4,9890
+126,78,Sports,West,4,10347
+127,78,Books,North,4,3353
+128,78,Electronics,South,4,23289
+129,78,Clothing,East,2,6361
+130,78,Home & Living,West,2,3116
+131,77,Home & Living,South,1,11476
+132,77,Sports,East,1,2643
+133,77,Books,West,4,2559
+134,77,Electronics,North,2,10455
+135,77,Clothing,South,1,4544
+136,77,Home & Living,East,1,20698
+137,77,Sports,West,1,8707
+138,77,Books,North,4,991
+139,77,Electronics,South,2,78880
+140,77,Clothing,East,1,11647
+141,76,Clothing,North,1,8368
+142,76,Home & Living,South,3,9744
+143,76,Sports,East,2,11295
+144,76,Books,West,2,1587
+145,76,Electronics,North,4,20154
+146,76,Clothing,South,3,8991
+147,76,Home & Living,East,3,3577
+148,76,Sports,West,1,16017
+149,76,Books,North,1,800
+150,76,Electronics,South,2,69307
+151,75,Electronics,West,3,20361
+152,75,Clothing,North,3,2627
+153,75,Home & Living,South,2,13308
+154,75,Sports,East,3,6169
+155,75,Books,West,4,3915
+156,75,Electronics,North,3,83173
+157,75,Clothing,South,1,10586
+158,75,Home & Living,East,3,22937
+159,75,Sports,West,1,5400
+160,75,Books,North,3,972
+161,74,Books,East,1,3540
+162,74,Electronics,West,2,38697
+163,74,Clothing,North,3,11409
+164,74,Home & Living,South,2,24714
+165,74,Sports,East,3,7671
+166,74,Books,West,3,2570
+167,74,Electronics,North,4,35914
+168,74,Clothing,South,1,3012
+169,74,Home & Living,East,4,10266
+170,74,Sports,West,1,1116
+171,73,Sports,South,3,5286
+172,73,Books,East,3,1161
+173,73,Electronics,West,4,75309
+174,73,Clothing,North,4,10689
+175,73,Home & Living,South,1,4865
+176,73,Sports,East,1,5884
+177,73,Books,West,1,3918
+178,73,Electronics,North,3,79350
+179,73,Clothing,South,2,8541
+180,73,Home & Living,East,2,2570
+181,72,Home & Living,North,3,13148
+182,72,Sports,South,1,12724
+183,72,Books,East,2,3293
+184,72,Electronics,West,2,16473
+185,72,Clothing,North,3,10673
+186,72,Home & Living,South,4,21537
+187,72,Sports,East,2,8757
+188,72,Books,West,2,4498
+189,72,Electronics,North,2,57040
+190,72,Clothing,South,1,4438
+191,71,Clothing,West,3,8245
+192,71,Home & Living,North,2,9942
+193,71,Sports,South,2,4542
+194,71,Books,East,4,4072
+195,71,Electronics,West,1,64694
+196,71,Clothing,North,2,4769
+197,71,Home & Living,South,4,12657
+198,71,Sports,East,3,8457
+199,71,Books,West,2,596
+200,71,Electronics,North,2,55227
+201,70,Electronics,East,3,39517
+202,70,Clothing,West,1,6073
+203,70,Home & Living,North,3,22220
+204,70,Sports,South,4,11851
+205,70,Books,East,1,972
+206,70,Electronics,West,3,26405
+207,70,Clothing,North,3,2126
+208,70,Home & Living,South,1,20748
+209,70,Sports,East,4,12327
+210,70,Books,West,3,2287
+211,69,Books,South,1,2077
+212,69,Electronics,East,2,36386
+213,69,Clothing,West,1,8644
+214,69,Home & Living,North,1,18236
+215,69,Sports,South,2,12934
+216,69,Books,East,4,786
+217,69,Electronics,West,3,84678
+218,69,Clothing,North,3,3541
+219,69,Home & Living,South,3,17817
+220,69,Sports,East,3,14382
+221,68,Sports,North,3,14185
+222,68,Books,South,3,2770
+223,68,Electronics,East,2,28144
+224,68,Clothing,West,4,7711
+225,68,Home & Living,North,2,21369
+226,68,Sports,South,3,14306
+227,68,Books,East,1,1744
+228,68,Electronics,West,3,30549
+229,68,Clothing,North,4,11002
+230,68,Home & Living,South,3,16436
+231,67,Home & Living,West,4,15688
+232,67,Sports,North,2,17750
+233,67,Books,South,4,3751
+234,67,Electronics,East,2,89356
+235,67,Clothing,West,1,6149
+236,67,Home & Living,North,3,4260
+237,67,Sports,South,2,11171
+238,67,Books,East,2,3803
+239,67,Electronics,West,2,22313
+240,67,Clothing,North,1,2257
+241,66,Clothing,East,2,9284
+242,66,Home & Living,West,1,16123
+243,66,Sports,North,4,7371
+244,66,Books,South,4,2524
+245,66,Electronics,East,4,34979
+246,66,Clothing,West,2,1590
+247,66,Home & Living,North,1,15131
+248,66,Sports,South,2,6763
+249,66,Books,East,4,705
+250,66,Electronics,West,2,18906
+251,65,Electronics,South,4,20477
+252,65,Clothing,East,4,10202
+253,65,Home & Living,West,3,15702
+254,65,Sports,North,4,15611
+255,65,Books,South,2,3546
+256,65,Electronics,East,4,61991
+257,65,Clothing,West,3,5550
+258,65,Home & Living,North,3,18281
+259,65,Sports,South,4,8839
+260,65,Books,East,3,2301
+261,64,Books,North,1,3422
+262,64,Electronics,South,3,33735
+263,64,Clothing,East,3,7002
+264,64,Home & Living,West,3,18899
+265,64,Sports,North,1,5534
+266,64,Books,South,2,1447
+267,64,Electronics,East,4,23028
+268,64,Clothing,West,2,2552
+269,64,Home & Living,North,4,14556
+270,64,Sports,South,3,16267
+271,63,Sports,West,4,3040
+272,63,Books,North,2,3911
+273,63,Electronics,South,4,54049
+274,63,Clothing,East,1,10932
+275,63,Home & Living,West,4,16829
+276,63,Sports,North,1,12526
+277,63,Books,South,3,3586
+278,63,Electronics,East,4,57921
+279,63,Clothing,West,2,9499
+280,63,Home & Living,North,2,10143
+281,62,Home & Living,East,4,17113
+282,62,Sports,West,1,13742
+283,62,Books,North,3,3239
+284,62,Electronics,South,4,24632
+285,62,Clothing,East,4,3591
+286,62,Home & Living,West,1,14111
+287,62,Sports,North,1,3750
+288,62,Books,South,4,1055
+289,62,Electronics,East,4,26819
+290,62,Clothing,West,1,5762
+291,61,Clothing,South,4,6863
+292,61,Home & Living,East,2,16099
+293,61,Sports,West,3,12059
+294,61,Books,North,4,1639
+295,61,Electronics,South,4,36065
+296,61,Clothing,East,1,9205
+297,61,Home & Living,West,1,18875
+298,61,Sports,North,1,12467
+299,61,Books,South,2,3162
+300,61,Electronics,East,1,88426
+301,60,Electronics,North,1,7067
+302,60,Clothing,South,2,4766
+303,60,Home & Living,East,1,21559
+304,60,Sports,West,2,8816
+305,60,Books,North,2,2439
+306,60,Electronics,South,1,76920
+307,60,Clothing,East,2,9119
+308,60,Home & Living,West,3,13287
+309,60,Sports,North,2,4753
+310,60,Books,South,2,4451
+311,59,Books,West,3,942
+312,59,Electronics,North,1,43888
+313,59,Clothing,South,4,7998
+314,59,Home & Living,East,2,3690
+315,59,Sports,West,2,4339
+316,59,Books,North,3,3982
+317,59,Electronics,South,1,77177
+318,59,Clothing,East,1,7188
+319,59,Home & Living,West,4,22876
+320,59,Sports,North,3,3259
+321,58,Sports,East,3,1414
+322,58,Books,West,4,3868
+323,58,Electronics,North,4,16833
+324,58,Clothing,South,4,7434
+325,58,Home & Living,East,4,24377
+326,58,Sports,West,2,15270
+327,58,Books,North,2,3505
+328,58,Electronics,South,3,83728
+329,58,Clothing,East,4,9116
+330,58,Home & Living,West,4,20614
+331,57,Home & Living,South,3,11761
+332,57,Sports,East,2,3839
+333,57,Books,West,3,4111
+334,57,Electronics,North,4,34963
+335,57,Clothing,South,4,10836
+336,57,Home & Living,East,4,12223
+337,57,Sports,West,1,17197
+338,57,Books,North,3,1244
+339,57,Electronics,South,4,30802
+340,57,Clothing,East,3,5732
+341,56,Clothing,North,3,6081
+342,56,Home & Living,South,3,19412
+343,56,Sports,East,1,17928
+344,56,Books,West,2,850
+345,56,Electronics,North,2,56271
+346,56,Clothing,South,4,10596
+347,56,Home & Living,East,2,23829
+348,56,Sports,West,4,17083
+349,56,Books,North,4,3747
+350,56,Electronics,South,1,15196
+351,55,Electronics,West,3,32045
+352,55,Clothing,North,4,5486
+353,55,Home & Living,South,3,22956
+354,55,Sports,East,3,16507
+355,55,Books,West,3,2242
+356,55,Electronics,North,3,49112
+357,55,Clothing,South,4,5938
+358,55,Home & Living,East,3,9437
+359,55,Sports,West,2,4953
+360,55,Books,North,2,1792
+361,54,Books,East,1,3542
+362,54,Electronics,West,2,28105
+363,54,Clothing,North,2,9433
+364,54,Home & Living,South,3,24943
+365,54,Sports,East,3,4294
+366,54,Books,West,2,1713
+367,54,Electronics,North,2,50301
+368,54,Clothing,South,2,6452
+369,54,Home & Living,East,1,24400
+370,54,Sports,West,2,9988
+371,53,Sports,South,1,2786
+372,53,Books,East,3,3356
+373,53,Electronics,West,2,86606
+374,53,Clothing,North,4,3180
+375,53,Home & Living,South,1,20010
+376,53,Sports,East,3,16381
+377,53,Books,West,4,2304
+378,53,Electronics,North,3,27164
+379,53,Clothing,South,1,5636
+380,53,Home & Living,East,4,4938
+381,52,Home & Living,North,1,14330
+382,52,Sports,South,4,3427
+383,52,Books,East,1,1121
+384,52,Electronics,West,2,76772
+385,52,Clothing,North,3,2895
+386,52,Home & Living,South,2,5081
+387,52,Sports,East,4,8395
+388,52,Books,West,4,2345
+389,52,Electronics,North,4,41974
+390,52,Clothing,South,4,6503
+391,51,Clothing,West,1,11488
+392,51,Home & Living,North,1,8008
+393,51,Sports,South,2,9671
+394,51,Books,East,1,1143
+395,51,Electronics,West,2,25782
+396,51,Clothing,North,1,4064
+397,51,Home & Living,South,1,14586
+398,51,Sports,East,4,16398
+399,51,Books,West,3,633
+400,51,Electronics,North,2,40762
+401,50,Electronics,East,3,62510
+402,50,Clothing,West,1,5324
+403,50,Home & Living,North,3,21681
+404,50,Sports,South,2,14930
+405,50,Books,East,1,2730
+406,50,Electronics,West,2,87886
+407,50,Clothing,North,2,5852
+408,50,Home & Living,South,2,3539
+409,50,Sports,East,1,6436
+410,50,Books,West,3,2937
+411,49,Books,South,3,2298
+412,49,Electronics,East,1,64433
+413,49,Clothing,West,3,8094
+414,49,Home & Living,North,3,17599
+415,49,Sports,South,4,15344
+416,49,Books,East,1,2949
+417,49,Electronics,West,1,59626
+418,49,Clothing,North,3,11391
+419,49,Home & Living,South,3,2047
+420,49,Sports,East,1,8501
+421,48,Sports,North,1,9831
+422,48,Books,South,1,3625
+423,48,Electronics,East,2,64669
+424,48,Clothing,West,4,6057
+425,48,Home & Living,North,2,20380
+426,48,Sports,South,4,17112
+427,48,Books,East,1,2425
+428,48,Electronics,West,3,56523
+429,48,Clothing,North,3,6760
+430,48,Home & Living,South,1,6469
+431,47,Home & Living,West,3,14688
+432,47,Sports,North,4,10444
+433,47,Books,South,4,3832
+434,47,Electronics,East,1,62614
+435,47,Clothing,West,1,6653
+436,47,Home & Living,North,3,11793
+437,47,Sports,South,1,14244
+438,47,Books,East,1,3193
+439,47,Electronics,West,4,57165
+440,47,Clothing,North,1,4573
+441,46,Clothing,East,3,11701
+442,46,Home & Living,West,4,21693
+443,46,Sports,North,4,2691
+444,46,Books,South,2,1593
+445,46,Electronics,East,2,40752
+446,46,Clothing,West,4,9441
+447,46,Home & Living,North,1,2145
+448,46,Sports,South,2,6189
+449,46,Books,East,3,2756
+450,46,Electronics,West,1,75384
+451,45,Electronics,South,4,15217
+452,45,Clothing,East,2,3358
+453,45,Home & Living,West,4,5049
+454,45,Sports,North,2,17330
+455,45,Books,South,3,2584
+456,45,Electronics,East,3,57459
+457,45,Clothing,West,4,9236
+458,45,Home & Living,North,2,16167
+459,45,Sports,South,2,13569
+460,45,Books,East,2,4275
+461,44,Books,North,2,4039
+462,44,Electronics,South,1,39208
+463,44,Clothing,East,4,7068
+464,44,Home & Living,West,3,1284
+465,44,Sports,North,3,10783
+466,44,Books,South,4,4044
+467,44,Electronics,East,2,61529
+468,44,Clothing,West,4,7154
+469,44,Home & Living,North,3,19285
+470,44,Sports,South,4,15920
+471,43,Sports,West,3,7181
+472,43,Books,North,2,2842
+473,43,Electronics,South,4,33613
+474,43,Clothing,East,4,2215
+475,43,Home & Living,West,3,16698
+476,43,Sports,North,4,13651
+477,43,Books,South,2,2528
+478,43,Electronics,East,1,19547
+479,43,Clothing,West,3,3144
+480,43,Home & Living,North,4,4467
+481,42,Home & Living,East,4,1702
+482,42,Sports,West,2,14434
+483,42,Books,North,2,806
+484,42,Electronics,South,4,37737
+485,42,Clothing,East,3,11711
+486,42,Home & Living,West,4,22493
+487,42,Sports,North,1,11766
+488,42,Books,South,4,4408
+489,42,Electronics,East,3,85155
+490,42,Clothing,West,4,10364
+491,41,Clothing,South,1,11616
+492,41,Home & Living,East,1,8892
+493,41,Sports,West,3,8454
+494,41,Books,North,1,2277
+495,41,Electronics,South,1,86066
+496,41,Clothing,East,1,8769
+497,41,Home & Living,West,2,23941
+498,41,Sports,North,3,1948
+499,41,Books,South,1,1828
+500,41,Electronics,East,1,41452
+501,40,Electronics,North,3,52131
+502,40,Clothing,South,4,3885
+503,40,Home & Living,East,2,18605
+504,40,Sports,West,4,6900
+505,40,Books,North,2,1217
+506,40,Electronics,South,1,82887
+507,40,Clothing,East,4,11653
+508,40,Home & Living,West,2,17507
+509,40,Sports,North,2,8608
+510,40,Books,South,4,3112
+511,39,Books,West,3,2382
+512,39,Electronics,North,3,4231
+513,39,Clothing,South,4,6212
+514,39,Home & Living,East,2,3620
+515,39,Sports,West,4,12323
+516,39,Books,North,3,3117
+517,39,Electronics,South,4,35780
+518,39,Clothing,East,4,6449
+519,39,Home & Living,West,2,13805
+520,39,Sports,North,4,4494
+521,38,Sports,East,2,13496
+522,38,Books,West,3,2854
+523,38,Electronics,North,3,41696
+524,38,Clothing,South,1,7984
+525,38,Home & Living,East,3,1465
+526,38,Sports,West,1,17276
+527,38,Books,North,3,3677
+528,38,Electronics,South,2,82569
+529,38,Clothing,East,3,5088
+530,38,Home & Living,West,2,21545
+531,37,Home & Living,South,3,23408
+532,37,Sports,East,2,4183
+533,37,Books,West,1,1765
+534,37,Electronics,North,4,7373
+535,37,Clothing,South,3,3653
+536,37,Home & Living,East,1,10870
+537,37,Sports,West,3,14615
+538,37,Books,North,2,1322
+539,37,Electronics,South,2,73701
+540,37,Clothing,East,3,10197
+541,36,Clothing,North,3,4195
+542,36,Home & Living,South,3,16989
+543,36,Sports,East,3,12099
+544,36,Books,West,1,2418
+545,36,Electronics,North,1,21449
+546,36,Clothing,South,2,8011
+547,36,Home & Living,East,3,4159
+548,36,Sports,West,4,1456
+549,36,Books,North,3,2697
+550,36,Electronics,South,1,62609
+551,35,Electronics,West,3,37362
+552,35,Clothing,North,4,11961
+553,35,Home & Living,South,3,4750
+554,35,Sports,East,2,16449
+555,35,Books,West,1,3037
+556,35,Electronics,North,3,82964
+557,35,Clothing,South,2,2535
+558,35,Home & Living,East,4,24172
+559,35,Sports,West,3,14379
+560,35,Books,North,1,1072
+561,34,Books,East,1,4375
+562,34,Electronics,West,1,42893
+563,34,Clothing,North,4,3402
+564,34,Home & Living,South,1,8893
+565,34,Sports,East,2,13735
+566,34,Books,West,4,2019
+567,34,Electronics,North,4,79983
+568,34,Clothing,South,2,8297
+569,34,Home & Living,East,1,17234
+570,34,Sports,West,4,10166
+571,33,Sports,South,1,13141
+572,33,Books,East,2,2316
+573,33,Electronics,West,4,33947
+574,33,Clothing,North,3,3127
+575,33,Home & Living,South,3,19041
+576,33,Sports,East,3,2984
+577,33,Books,West,4,1630
+578,33,Electronics,North,2,19011
+579,33,Clothing,South,4,3001
+580,33,Home & Living,East,2,22227
+581,32,Home & Living,North,1,2857
+582,32,Sports,South,3,8981
+583,32,Books,East,2,3723
+584,32,Electronics,West,2,11992
+585,32,Clothing,North,2,11107
+586,32,Home & Living,South,2,8834
+587,32,Sports,East,3,5835
+588,32,Books,West,1,1635
+589,32,Electronics,North,2,20038
+590,32,Clothing,South,3,4358
+591,31,Clothing,West,1,1922
+592,31,Home & Living,North,2,1686
+593,31,Sports,South,3,8796
+594,31,Books,East,3,564
+595,31,Electronics,West,2,37782
+596,31,Clothing,North,1,3576
+597,31,Home & Living,South,4,18438
+598,31,Sports,East,1,3082
+599,31,Books,West,4,2336
+600,31,Electronics,North,3,70271
+601,30,Electronics,East,1,62245
+602,30,Clothing,West,2,11577
+603,30,Home & Living,North,1,22790
+604,30,Sports,South,3,16009
+605,30,Books,East,1,749
+606,30,Electronics,West,4,55640
+607,30,Clothing,North,4,3268
+608,30,Home & Living,South,4,24543
+609,30,Sports,East,4,3408
+610,30,Books,West,1,1819
+611,29,Books,South,2,769
+612,29,Electronics,East,2,39046
+613,29,Clothing,West,3,7740
+614,29,Home & Living,North,3,16067
+615,29,Sports,South,4,4249
+616,29,Books,East,1,3993
+617,29,Electronics,West,2,59370
+618,29,Clothing,North,4,5243
+619,29,Home & Living,South,4,12306
+620,29,Sports,East,4,14065
+621,28,Sports,North,4,4115
+622,28,Books,South,3,2248
+623,28,Electronics,East,3,36408
+624,28,Clothing,West,3,4000
+625,28,Home & Living,North,4,3399
+626,28,Sports,South,1,3797
+627,28,Books,East,1,2268
+628,28,Electronics,West,1,51843
+629,28,Clothing,North,2,10615
+630,28,Home & Living,South,1,20417
+631,27,Home & Living,West,3,23154
+632,27,Sports,North,1,14461
+633,27,Books,South,3,4078
+634,27,Electronics,East,4,9743
+635,27,Clothing,West,3,11337
+636,27,Home & Living,North,3,12722
+637,27,Sports,South,1,17626
+638,27,Books,East,2,1133
+639,27,Electronics,West,4,32392
+640,27,Clothing,North,1,7236
+641,26,Clothing,East,3,3382
+642,26,Home & Living,West,3,20012
+643,26,Sports,North,2,15061
+644,26,Books,South,1,2994
+645,26,Electronics,East,3,6794
+646,26,Clothing,West,2,5977
+647,26,Home & Living,North,3,12335
+648,26,Sports,South,3,1200
+649,26,Books,East,2,4062
+650,26,Electronics,West,2,77228
+651,25,Electronics,South,4,12120
+652,25,Clothing,East,2,11873
+653,25,Home & Living,West,1,4206
+654,25,Sports,North,2,13327
+655,25,Books,South,4,2358
+656,25,Electronics,East,3,23631
+657,25,Clothing,West,3,6605
+658,25,Home & Living,North,3,19798
+659,25,Sports,South,1,2723
+660,25,Books,East,2,1144
+661,24,Books,North,1,3260
+662,24,Electronics,South,1,38665
+663,24,Clothing,East,4,8447
+664,24,Home & Living,West,4,21092
+665,24,Sports,North,4,14571
+666,24,Books,South,3,1382
+667,24,Electronics,East,1,48242
+668,24,Clothing,West,4,3316
+669,24,Home & Living,North,3,23423
+670,24,Sports,South,4,11106
+671,23,Sports,West,1,8225
+672,23,Books,North,4,2954
+673,23,Electronics,South,1,4007
+674,23,Clothing,East,2,6438
+675,23,Home & Living,West,2,5696
+676,23,Sports,North,3,10484
+677,23,Books,South,3,991
+678,23,Electronics,East,1,68193
+679,23,Clothing,West,4,4378
+680,23,Home & Living,North,2,13658
+681,22,Home & Living,East,2,17592
+682,22,Sports,West,3,3361
+683,22,Books,North,4,4029
+684,22,Electronics,South,1,60176
+685,22,Clothing,East,1,9032
+686,22,Home & Living,West,1,11458
+687,22,Sports,North,4,14252
+688,22,Books,South,4,1685
+689,22,Electronics,East,1,56088
+690,22,Clothing,West,1,6821
+691,21,Clothing,South,2,11627
+692,21,Home & Living,East,4,23797
+693,21,Sports,West,3,3887
+694,21,Books,North,4,3959
+695,21,Electronics,South,1,34891
+696,21,Clothing,East,4,11148
+697,21,Home & Living,West,4,18369
+698,21,Sports,North,1,13968
+699,21,Books,South,3,3554
+700,21,Electronics,East,3,32041
+701,20,Electronics,North,3,25037
+702,20,Clothing,South,1,9863
+703,20,Home & Living,East,1,18586
+704,20,Sports,West,2,12448
+705,20,Books,North,3,3479
+706,20,Electronics,South,2,33968
+707,20,Clothing,East,1,3899
+708,20,Home & Living,West,3,7664
+709,20,Sports,North,2,6009
+710,20,Books,South,1,1225
+711,19,Books,West,4,2400
+712,19,Electronics,North,4,76989
+713,19,Clothing,South,3,11776
+714,19,Home & Living,East,3,6146
+715,19,Sports,West,4,3237
+716,19,Books,North,4,2311
+717,19,Electronics,South,3,39002
+718,19,Clothing,East,1,7266
+719,19,Home & Living,West,1,11371
+720,19,Sports,North,4,15808
+721,18,Sports,East,1,2864
+722,18,Books,West,3,3906
+723,18,Electronics,North,3,13057
+724,18,Clothing,South,1,11576
+725,18,Home & Living,East,4,16362
+726,18,Sports,West,1,15736
+727,18,Books,North,2,1816
+728,18,Electronics,South,4,68715
+729,18,Clothing,East,2,2513
+730,18,Home & Living,West,4,4591
+731,17,Home & Living,South,3,24606
+732,17,Sports,East,1,17533
+733,17,Books,West,2,660
+734,17,Electronics,North,2,60377
+735,17,Clothing,South,4,10086
+736,17,Home & Living,East,2,13124
+737,17,Sports,West,3,10269
+738,17,Books,North,4,2174
+739,17,Electronics,South,3,81366
+740,17,Clothing,East,1,11836
+741,16,Clothing,North,3,2579
+742,16,Home & Living,South,3,4296
+743,16,Sports,East,4,10310
+744,16,Books,West,3,3464
+745,16,Electronics,North,2,46694
+746,16,Clothing,South,1,11047
+747,16,Home & Living,East,2,12662
+748,16,Sports,West,3,13843
+749,16,Books,North,2,2937
+750,16,Electronics,South,1,43577
+751,15,Electronics,West,4,87343
+752,15,Clothing,North,3,3593
+753,15,Home & Living,South,1,22368
+754,15,Sports,East,4,17662
+755,15,Books,West,3,574
+756,15,Electronics,North,3,43483
+757,15,Clothing,South,2,5009
+758,15,Home & Living,East,3,17134
+759,15,Sports,West,2,8423
+760,15,Books,North,2,1134
+761,14,Books,East,1,1711
+762,14,Electronics,West,1,69543
+763,14,Clothing,North,1,7017
+764,14,Home & Living,South,2,20770
+765,14,Sports,East,4,6054
+766,14,Books,West,2,1240
+767,14,Electronics,North,2,60366
+768,14,Clothing,South,1,8231
+769,14,Home & Living,East,3,23363
+770,14,Sports,West,2,15555
+771,13,Sports,South,3,15710
+772,13,Books,East,2,2687
+773,13,Electronics,West,2,43562
+774,13,Clothing,North,4,4678
+775,13,Home & Living,South,3,23426
+776,13,Sports,East,4,16128
+777,13,Books,West,3,3687
+778,13,Electronics,North,4,68916
+779,13,Clothing,South,4,4155
+780,13,Home & Living,East,2,21013
+781,12,Home & Living,North,2,9392
+782,12,Sports,South,1,16747
+783,12,Books,East,3,2771
+784,12,Electronics,West,1,70621
+785,12,Clothing,North,1,6170
+786,12,Home & Living,South,1,6453
+787,12,Sports,East,3,15723
+788,12,Books,West,2,3903
+789,12,Electronics,North,4,15021
+790,12,Clothing,South,2,8891
+791,11,Clothing,West,3,1936
+792,11,Home & Living,North,4,2945
+793,11,Sports,South,4,17449
+794,11,Books,East,3,1465
+795,11,Electronics,West,4,13696
+796,11,Clothing,North,3,5178
+797,11,Home & Living,South,1,11642
+798,11,Sports,East,1,11986
+799,11,Books,West,2,1063
+800,11,Electronics,North,1,40601
+801,10,Electronics,East,4,21191
+802,10,Clothing,West,4,8849
+803,10,Home & Living,North,1,3796
+804,10,Sports,South,1,9386
+805,10,Books,East,2,3920
+806,10,Electronics,West,2,74932
+807,10,Clothing,North,4,3321
+808,10,Home & Living,South,3,8986
+809,10,Sports,East,3,4992
+810,10,Books,West,1,1476
+811,9,Books,South,4,3117
+812,9,Electronics,East,4,11232
+813,9,Clothing,West,1,9689
+814,9,Home & Living,North,1,21907
+815,9,Sports,South,2,5704
+816,9,Books,East,3,2258
+817,9,Electronics,West,1,83584
+818,9,Clothing,North,3,5441
+819,9,Home & Living,South,4,7337
+820,9,Sports,East,1,12816
+821,8,Sports,North,1,17624
+822,8,Books,South,1,2099
+823,8,Electronics,East,4,8706
+824,8,Clothing,West,4,7616
+825,8,Home & Living,North,3,1732
+826,8,Sports,South,3,3213
+827,8,Books,East,3,1487
+828,8,Electronics,West,1,79271
+829,8,Clothing,North,3,3685
+830,8,Home & Living,South,1,12744
+831,7,Home & Living,West,3,22263
+832,7,Sports,North,2,16224
+833,7,Books,South,4,3087
+834,7,Electronics,East,2,20675
+835,7,Clothing,West,1,8998
+836,7,Home & Living,North,1,10815
+837,7,Sports,South,2,2435
+838,7,Books,East,2,4128
+839,7,Electronics,West,1,44365
+840,7,Clothing,North,3,9944
+841,6,Clothing,East,4,10397
+842,6,Home & Living,West,4,9500
+843,6,Sports,North,1,7262
+844,6,Books,South,3,1962
+845,6,Electronics,East,1,88948
+846,6,Clothing,West,3,5976
+847,6,Home & Living,North,1,13259
+848,6,Sports,South,4,14107
+849,6,Books,East,4,4164
+850,6,Electronics,West,4,47438
+851,5,Electronics,South,2,68038
+852,5,Clothing,East,4,7518
+853,5,Home & Living,West,3,3907
+854,5,Sports,North,4,3586
+855,5,Books,South,4,2967
+856,5,Electronics,East,2,74496
+857,5,Clothing,West,3,6762
+858,5,Home & Living,North,1,3823
+859,5,Sports,South,3,10687
+860,5,Books,East,3,2326
+861,4,Books,North,4,1182
+862,4,Electronics,South,4,49077
+863,4,Clothing,East,4,2193
+864,4,Home & Living,West,3,21347
+865,4,Sports,North,4,9996
+866,4,Books,South,1,807
+867,4,Electronics,East,4,50619
+868,4,Clothing,West,2,2010
+869,4,Home & Living,North,2,21108
+870,4,Sports,South,4,2140
+871,3,Sports,West,2,3203
+872,3,Books,North,2,3688
+873,3,Electronics,South,3,50467
+874,3,Clothing,East,4,10793
+875,3,Home & Living,West,1,21027
+876,3,Sports,North,2,15743
+877,3,Books,South,3,2023
+878,3,Electronics,East,4,13077
+879,3,Clothing,West,2,10174
+880,3,Home & Living,North,3,14242
+881,2,Home & Living,East,3,22484
+882,2,Sports,West,3,9179
+883,2,Books,North,1,606
+884,2,Electronics,South,2,68410
+885,2,Clothing,East,4,10702
+886,2,Home & Living,West,1,9777
+887,2,Sports,North,3,15623
+888,2,Books,South,2,3006
+889,2,Electronics,East,3,67382
+890,2,Clothing,West,2,3509
+891,1,Clothing,South,2,2713
+892,1,Home & Living,East,4,6857
+893,1,Sports,West,4,3876
+894,1,Books,North,3,3235
+895,1,Electronics,South,3,11511
+896,1,Clothing,East,3,6414
+897,1,Home & Living,West,2,24524
+898,1,Sports,North,2,12845
+899,1,Books,South,2,997
+900,1,Electronics,East,2,21202
